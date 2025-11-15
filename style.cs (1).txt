@@ -1,0 +1,79 @@
+/* Basic Reset and Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4; /* Light background for the overall page */
+    display: flex;
+    justify-content: center; /* Center the content container horizontally */
+}
+
+/* Container to hold the main article content */
+.content-container {
+    max-width: 800px;
+    width: 100%;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for definition */
+    text-align: center; /* Center all text content within the container */
+}
+
+/* Heading/Title Styling */
+h1 {
+    color: #007bff; /* Bright blue color for the title */
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: justify; /* Text inside paragraphs is justified */
+    text-align-last: center; /* Tries to center the last line, though usually centers the whole text in a centered container */
+    max-width: 600px; /* Constrain paragraph width for better readability */
+    margin-left: auto; /* Center the paragraph block */
+    margin-right: auto;
+    color: #333;
+}
+
+/* Styling for the first letter in each main paragraph */
+.first-letter {
+    color: red;
+    font-size: 20px; /* Slightly larger than the rest of the text */
+    font-weight: bold;
+    /* Optional: Use float and font-size for a true 'drop cap' effect: */
+    /* float: left; */
+    /* font-size: 4em; */
+    /* line-height: 0.8; */
+    /* margin-right: 5px; */
+}
+
+/* Links Section Styling */
+.links-section {
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-size: 14px;
+    color: #999;
+}
+
+/* Link Styling */
+.read-more, .visit-website {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.read-more:hover, .visit-website:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text Styling */
+.footer-text {
+    font-style: italic;
+    color: #6c757d;
+    font-size: 14px;
+    margin-top: 50px; /* Add space above the 'Thank you' message */
+    text-align: center; /* Ensure the footer text is perfectly centered */
+}
